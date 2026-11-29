@@ -120,7 +120,7 @@ export function AssetCard({ asset, className }: AssetCardProps) {
 
               {/* Cost & Vendor URL */}
               <div className="flex items-center gap-4 mt-2">
-                {asset.cost !== undefined && (
+                {asset.cost != null && (
                   <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
                     <DollarSign className="h-4 w-4" />
                     <span className="font-bold">${asset.cost.toFixed(2)}</span>

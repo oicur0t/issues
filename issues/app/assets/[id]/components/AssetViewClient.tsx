@@ -358,7 +358,7 @@ export function AssetViewClient({ asset, projects, canEdit }: Readonly<AssetView
             )}
 
             {/* Cost */}
-            {asset.cost !== undefined && (
+            {asset.cost != null && (
               <div>
                 <div className="text-sm font-bold text-muted-foreground mb-1 flex items-center gap-1">
                   <DollarSign className="h-3.5 w-3.5" />

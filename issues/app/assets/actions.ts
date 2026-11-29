@@ -54,7 +54,7 @@ export async function createAsset(data: CreateAssetData): Promise<Asset> {
       os: data.os?.trim(),
       provider: data.provider?.trim(),
       location: data.location?.trim(),
-      cost: data.cost,
+      cost: data.cost ?? undefined,
       vendorUrl: data.vendorUrl?.trim(),
       accounts: data.accounts || [],
       customFields: data.customFields || [],
